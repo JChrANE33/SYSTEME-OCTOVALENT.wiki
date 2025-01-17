@@ -19,6 +19,7 @@ Un protocole de communication élaboré est intégré, permettant une gestion fi
 La table primaire octovalente est le cœur du système. Elle définit la structure et le fonctionnement du protocole octovalent.
 
 ### Composants principaux
+
 Entrée (ENT) : Définit le type de matrice et son rôle dans la chaîne de communication.
 
 Spatialité (SIZ, LEN) : Gère la taille des matrices et la longueur des chaînes matricielles.
