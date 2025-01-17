@@ -67,8 +67,11 @@ Le système offre de nouvelles possibilités pour le cryptage et la sécurisatio
 # 3/ Défis techniques
 ## 3.1/ Compatibilité : 
 Assurer la compatibilité avec les systèmes binaires existants est un défi majeur. Le système prévoit des mécanismes de conversion, mais leur implémentation efficace reste à développer.
+
 Si ENT = 1 et SIZ = 0 => binaire linéaire, activation de la matrice 1x1, aucune conversion à effectuer, flux binaire classique.
+
 Si ENT = 1 et SIZ = 1 => binaire non linéaire, activation de la matrice par défaut 8x8, matriçage du binaire linéaire en binaire non linéaire.
+
 
 ## 3.2/ Performance : 
 Il faudra démontrer les avantages en termes de performance par rapport aux systèmes actuels, notamment en termes de vitesse de traitement et d'efficacité énergétique.
