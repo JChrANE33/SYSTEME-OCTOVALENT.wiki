@@ -5,7 +5,7 @@ Welcome to the SYSTEME-OCTOVALENT wiki!
 
 
 # 0/ Introduction
-Le système d'exploitation octovalent est un concept innovant qui propose de remplacer l'architecture binaire traditionnelle des ordinateurs par un système basé sur 8 états (0-7). Cette approche vise à offrir une plus grande densité d'information, une flexibilité accrue et de nouvelles possibilités en termes de traitement de données, notamment pour des applications avancées en robotique, intelligence artificielle et cryptographie.
+Le système d'exploitation octovalent est un concept innovant qui propose de compléter l'architecture binaire traditionnelle des ordinateurs par un système basé sur 8 états (0-7). Cette approche vise à offrir une plus grande densité d'information, une flexibilité accrue et de nouvelles possibilités en termes de traitement de données, notamment pour des applications avancées en robotique, intelligence artificielle et cryptographie.
 
 # 1/ Fondements théoriques
 ## 1.1/ Principe de base
