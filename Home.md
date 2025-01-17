@@ -20,22 +20,36 @@ La table primaire octovalente est le cœur du système. Elle définit la structu
 
 ### Composants principaux
 Entrée (ENT) : Définit le type de matrice et son rôle dans la chaîne de communication.
+
 Spatialité (SIZ, LEN) : Gère la taille des matrices et la longueur des chaînes matricielles.
+
 Identité (IDU, TYP) : Identifie de manière unique chaque matrice et spécifie le type de données.
+
 Temporalité (HH, MM, SS, DD, MM, AAA/TRO) : Intègre un système d'horodatage précis, incluant une "trotteuse octovalente".
+
 Communication (DST, XPD, CTR) : Gère les échanges entre différents "nodes" du système.
+
 Traitement (CNV, CRY, FLG) : Définit les opérations à effectuer sur les données.
+
 
 ## 1.5/ Matrices spécialisées
 La table définit des matrices de différentes tailles, chacune ayant un rôle spécifique :
 Matrice 1x1 : Activation
+
 Matrice 2x2 : Spatialité
+
 Matrice 3x3 : Identité
+
 Matrice 4x4 : Données
+
 Matrice 5x5 : Traitement
+
 Matrice 6x6 : Communication
+
 Matrice 7x7 : Services
+
 Matrice 8x8 : Temporalité
+
 
 # 2/ Applications potentielles
 
