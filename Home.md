@@ -35,6 +35,7 @@ Traitement (CNV, CRY, FLG) : Définit les opérations à effectuer sur les donn�
 
 ## 1.5/ Matrices spécialisées
 La table définit des matrices de différentes tailles, chacune ayant un rôle spécifique :
+
 Matrice 1x1 : Activation
 
 Matrice 2x2 : Spatialité
