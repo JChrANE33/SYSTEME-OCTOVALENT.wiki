@@ -1,6 +1,8 @@
 Welcome to the SYSTEME-OCTOVALENT wiki!
 
 # **Le système Octovalent : vers un nouveau paradigme du codage machine**
+![LOGO SYSTEME OCTOVALENT](https://github.com/user-attachments/assets/379c7527-2fda-4ea7-aa89-73f27c06fb2a)
+
 
 # 0/ Introduction
 Le système d'exploitation octovalent est un concept innovant qui propose de remplacer l'architecture binaire traditionnelle des ordinateurs par un système basé sur 8 états (0-7). Cette approche vise à offrir une plus grande densité d'information, une flexibilité accrue et de nouvelles possibilités en termes de traitement de données, notamment pour des applications avancées en robotique, intelligence artificielle et cryptographie.
@@ -11,6 +13,7 @@ Le système octovalent utilise 8 états au lieu des 2 états du système binaire
 
 ## 1.2/ Structure matricielle
 Les données sont organisées en matrices de tailles variables (1x1 à 8x8), offrant une grande flexibilité dans la représentation et le traitement de l'information.
+[TABLE_PRIMAIRE et MATRICE_OCTOVALENTE.pdf](https://github.com/user-attachments/files/18456726/TABLE_PRIMAIRE.et.MATRICE_OCTOVALENTE.pdf)
 
 ## 1.3/ Protocole de communication
 Un protocole de communication élaboré est intégré, permettant une gestion fine des échanges de données entre différents composants du système.
