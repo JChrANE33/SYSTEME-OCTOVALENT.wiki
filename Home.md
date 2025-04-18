@@ -2,7 +2,7 @@ Welcome to the SYSTEME-OCTOVALENT wiki!
 
 # **Le système Octovalent : du Quantique au Cosmique, vers un paradigme post-binaire du codage machine**
 ![LOGO SYSTEME OCTOVALENT](https://github.com/user-attachments/assets/379c7527-2fda-4ea7-aa89-73f27c06fb2a)
-L'octovalence n'est pas un système à bâtir, mais une réalité à révéler,
+### L'octovalence n'est pas un système à bâtir, mais une réalité à révéler,
 une rosace géométrique cachée dans le chaos du binaire. 
 
 # SOMMAIRE
